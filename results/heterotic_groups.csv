@@ -1,0 +1,13 @@
+"line","mean_SCA_with_group_I","mean_SCA_with_group_II","assigned_group","true_group","correct"
+"L01",-0.503,0.502,"I","I",TRUE
+"L02",-0.174,0.174,"I","I",TRUE
+"L03",-0.209,0.209,"I","I",TRUE
+"L04",-0.516,0.515,"I","I",TRUE
+"L05",0.245,-0.245,"II","II",TRUE
+"L06",0.342,-0.342,"II","II",TRUE
+"L07",0.085,-0.085,"II","II",TRUE
+"L08",0.346,-0.346,"II","II",TRUE
+"L09",-0.184,0.184,"I","I",TRUE
+"L10",-0.136,0.136,"I","I",TRUE
+"L11",0.33,-0.33,"II","II",TRUE
+"L12",0.372,-0.372,"II","II",TRUE
